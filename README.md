@@ -4,7 +4,7 @@ Time series analysis and forecasting of U.S. Consumer Price Index (CPI) inflatio
 
 ## Overview
 
-This notebook analyzes the FRED **CPIAUCSL** series (CPI for All Urban Consumers) and forecasts **year-over-year (YoY) inflation**, benchmarking six different modeling approaches against each other.
+The notebook, [`cpi_inflation_forecasting.ipynb`](cpi_inflation_forecasting.ipynb), analyzes the FRED **CPIAUCSL** series (CPI for All Urban Consumers) and forecasts **year-over-year (YoY) inflation**, benchmarking six different modeling approaches against each other.
 
 ## Data
 
